@@ -19,7 +19,7 @@
             "open_issues": 0,
             "owner": "HKUSTDial",
             "repo": "NL2SQL_Handbook",
-            "stars": 1638,
+            "stars": 1640,
             "topics": [
               "ai4db",
               "awesome",
@@ -96,7 +96,7 @@
             "open_issues": 73,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT-Hub",
-            "stars": 2014,
+            "stars": 2015,
             "topics": [
               "database",
               "datasets",
@@ -240,7 +240,7 @@
             "open_issues": 86,
             "owner": "AlibabaResearch",
             "repo": "DAMO-ConvAI",
-            "stars": 1626,
+            "stars": 1627,
             "topics": [
               "conversational-ai",
               "deep-learning",
@@ -266,7 +266,7 @@
             "open_issues": 86,
             "owner": "AlibabaResearch",
             "repo": "DAMO-ConvAI",
-            "stars": 1626,
+            "stars": 1627,
             "topics": [
               "conversational-ai",
               "deep-learning",
@@ -456,7 +456,7 @@
             "open_issues": 5,
             "owner": "wbbeyourself",
             "repo": "MAC-SQL",
-            "stars": 352,
+            "stars": 353,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -999,7 +999,7 @@
             "open_issues": 537,
             "owner": "meta-llama",
             "repo": "llama",
-            "stars": 59646,
+            "stars": 59644,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1020,7 +1020,7 @@
             "open_issues": 537,
             "owner": "meta-llama",
             "repo": "llama",
-            "stars": 59646,
+            "stars": 59644,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1063,7 +1063,7 @@
             "open_issues": 608,
             "owner": "zai-org",
             "repo": "ChatGLM-6B",
-            "stars": 40826,
+            "stars": 40823,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1084,7 +1084,7 @@
             "open_issues": 1039,
             "owner": "lm-sys",
             "repo": "FastChat",
-            "stars": 39549,
+            "stars": 39550,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1130,7 +1130,7 @@
             "open_issues": 214,
             "owner": "meta-llama",
             "repo": "llama3",
-            "stars": 29128,
+            "stars": 29127,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1151,7 +1151,7 @@
             "open_issues": 214,
             "owner": "meta-llama",
             "repo": "llama3",
-            "stars": 29128,
+            "stars": 29127,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1172,7 +1172,7 @@
             "open_issues": 214,
             "owner": "meta-llama",
             "repo": "llama3",
-            "stars": 29128,
+            "stars": 29127,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1190,10 +1190,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-01-09T03:05:47Z",
-            "open_issues": 75,
+            "open_issues": 73,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27787,
+            "stars": 27795,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1211,10 +1211,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-01-09T03:05:47Z",
-            "open_issues": 75,
+            "open_issues": 73,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27787,
+            "stars": 27795,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1232,10 +1232,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-01-09T03:05:47Z",
-            "open_issues": 75,
+            "open_issues": 73,
             "owner": "QwenLM",
             "repo": "Qwen3",
-            "stars": 27787,
+            "stars": 27795,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1253,10 +1253,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-05T13:55:17Z",
-            "open_issues": 43,
+            "open_issues": 42,
             "owner": "QwenLM",
             "repo": "Qwen",
-            "stars": 22093,
+            "stars": 22101,
             "topics": [
               "chinese",
               "flash-attention",
@@ -1284,7 +1284,7 @@
             "open_issues": 116,
             "owner": "meta-llama",
             "repo": "codellama",
-            "stars": 16190,
+            "stars": 16191,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1302,10 +1302,10 @@
             "language": "Python",
             "license": "NOASSERTION",
             "last_commit": "2024-06-27T04:05:08Z",
-            "open_issues": 450,
+            "open_issues": 449,
             "owner": "zai-org",
             "repo": "ChatGLM2-6B",
-            "stars": 15470,
+            "stars": 15471,
             "topics": [
               "chatglm",
               "chatglm-6b",
@@ -1331,7 +1331,7 @@
             "open_issues": 25,
             "owner": "OpenBMB",
             "repo": "MiniCPM",
-            "stars": 11943,
+            "stars": 11955,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1352,7 +1352,7 @@
             "open_issues": 1,
             "owner": "mistralai",
             "repo": "mistral-inference",
-            "stars": 10818,
+            "stars": 10821,
             "topics": [
               "llm",
               "llm-inference",
@@ -1377,7 +1377,7 @@
             "open_issues": 167,
             "owner": "nlpxucan",
             "repo": "WizardLM",
-            "stars": 9470,
+            "stars": 9472,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1451,7 +1451,7 @@
             "open_issues": 282,
             "owner": "baichuan-inc",
             "repo": "Baichuan2",
-            "stars": 4068,
+            "stars": 4067,
             "topics": [
               "artificial-intelligence",
               "benchmark",
@@ -1544,7 +1544,7 @@
             "open_issues": 115,
             "owner": "microsoft",
             "repo": "LoRA",
-            "stars": 13949,
+            "stars": 13952,
             "topics": [
               "adaptation",
               "deberta",
@@ -1576,7 +1576,7 @@
             "open_issues": 210,
             "owner": "artidoro",
             "repo": "qlora",
-            "stars": 11077,
+            "stars": 11074,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1594,10 +1594,10 @@
             "language": "Jupyter Notebook",
             "license": null,
             "last_commit": "2026-11-30T16:49:26Z",
-            "open_issues": 264,
+            "open_issues": 265,
             "owner": "huggingface",
             "repo": "blog",
-            "stars": 3583,
+            "stars": 3586,
             "topics": [
               "hacktoberfest"
             ]
@@ -1751,7 +1751,7 @@
             "open_issues": 86,
             "owner": "AlibabaResearch",
             "repo": "DAMO-ConvAI",
-            "stars": 1626,
+            "stars": 1627,
             "topics": [
               "conversational-ai",
               "deep-learning",
@@ -1795,7 +1795,7 @@
             "language": "HTML",
             "license": "MIT",
             "last_commit": "2026-08-12T13:01:36Z",
-            "open_issues": 140,
+            "open_issues": 141,
             "owner": "xlang-ai",
             "repo": "Spider2",
             "stars": 895,
@@ -1819,7 +1819,7 @@
             "open_issues": 8,
             "owner": "taolusi",
             "repo": "chisp",
-            "stars": 207,
+            "stars": 208,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1840,7 +1840,7 @@
             "open_issues": 15,
             "owner": "bird-bench",
             "repo": "mini_dev",
-            "stars": 198,
+            "stars": 199,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -1915,10 +1915,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-11-29T13:30:50Z",
-            "open_issues": 66,
+            "open_issues": 67,
             "owner": "FalkorDB",
             "repo": "QueryWeaver",
-            "stars": 1094,
+            "stars": 1096,
             "topics": [
               "falkordb",
               "semantic-layer",
@@ -1973,11 +1973,11 @@
             "id": 646410686,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:26:36Z",
-            "open_issues": 1278,
+            "last_commit": "2026-12-01T09:58:55Z",
+            "open_issues": 1285,
             "owner": "hiyouga",
             "repo": "LlamaFactory",
-            "stars": 76332,
+            "stars": 76356,
             "topics": [
               "agent",
               "ai",
@@ -2019,7 +2019,7 @@
             "open_issues": 0,
             "owner": "defog-ai",
             "repo": "sqlcoder",
-            "stars": 4045,
+            "stars": 4046,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:43.197Z"
@@ -2040,7 +2040,7 @@
             "open_issues": 73,
             "owner": "eosphoros-ai",
             "repo": "DB-GPT-Hub",
-            "stars": 2014,
+            "stars": 2015,
             "topics": [
               "database",
               "datasets",
@@ -2107,7 +2107,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:50:07.129Z",
+    "last_updated": "2026-12-02T12:34:05.475Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated tutorials and resources for Large Language Models, Text2SQL,  Text2DSL、Text2API、Text2Vis and more.",
@@ -2119,7 +2119,7 @@
       "open_issues": 13,
       "owner": "eosphoros-ai",
       "repo": "Awesome-Text2SQL",
-      "stars": 3784,
+      "stars": 3785,
       "topics": [
         "ai",
         "awesome",
